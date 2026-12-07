@@ -6,7 +6,7 @@
 
 Lagos, Nigeria | Frontend Developer at Traksend Technologies (Remote)
 
-[LinkedIn](https://www.linkedin.com/in/idowu-akinleye) · [Instagram](https://www.instagram.com/akinn_josh) · [Facebook](https://www.facebook.com/idowu.akinleye.34) · [Email](mailto:Idowujoshua241@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/idowu-akinleye) · [Instagram](https://www.instagram.com/idakinleye) · [Facebook](https://www.facebook.com/idowu.akinleye.34) · [Email](mailto:Idowujoshua241@gmail.com)
 
 </div>
 
@@ -14,7 +14,7 @@ Lagos, Nigeria | Frontend Developer at Traksend Technologies (Remote)
 
 ## 👋 About Me
 
-I'm a frontend developer who builds responsive, accessible web applications with React and JavaScript. I currently work remotely at Traksend Technologies, where I maintain the frontend of a production web app and ship feature updates alongside a UI/UX designer and backend developers.
+I'm a frontend developer who builds responsive, accessible web applications with React and JavaScript. I currently work remotely at Traksend, where I maintain the frontend of a production web app and ship feature updates alongside a UI/UX designer and backend developers.
 
 I came to frontend development through an Urban and Regional Planning degree and a data analytics year during NYSC. I build my own projects to learn, improve my skills, and gain practical experience.
 
@@ -43,7 +43,7 @@ REST APIs · Responsive Web Design · Accessibility · Framer Motion
 
 ## 💼 Experience
 
-### Frontend Web Developer — Traksend Technologies
+### Frontend Web Developer — Traksend
 **Remote | May 2026 – Present**
 
 - Maintain the frontend codebase of a production web application using TypeScript, Next.js, and React.
