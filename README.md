@@ -54,7 +54,7 @@ REST APIs · Responsive Web Design · Accessibility · Framer Motion
 **Remote | Jan 2026 – Apr 2026**
 
 - Worked in a cross-functional team on the TalentFlow educational platform.
-- Owned the Learner Dashboard and Assignment Management features.
+- Worked on the Learner Dashboard and Assignment Management features.
 - Collaborated with team members to implement frontend features using React.
 
 ### Graduate Intern (NYSC) — Frontend Development Training, New Horizons Company
